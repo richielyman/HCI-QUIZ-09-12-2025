@@ -1,0 +1,46 @@
+html{
+    width: 400px;
+    padding: 0;
+    margin: 0;
+    justify-content: space-around;
+}
+.main-nav {
+    background: #f9fbfc;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 5rem;
+    justify-content: space-around;
+    padding: 0;
+    align-items: center;
+    border-bottom: 0.08rem solid #000;
+    margin: 0;
+    position: sticky;
+    top: 0; 
+    left: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    height: 100%;
+}
+
+.main-nav h1 {
+    font-size: 2.5rem;
+}
+
+
+.nav-links ul {
+    height: 100%;
+    display: flex;
+    align-items: center; 
+    gap: 0; 
+    list-style-type: none;
+    font-size: 1.2rem;
+}
+
+.nav-links li {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
